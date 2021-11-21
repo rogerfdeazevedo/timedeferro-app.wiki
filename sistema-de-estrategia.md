@@ -9,7 +9,3 @@ São sorteadas de forma aleatória os três Tipos de Estratégias que o Jogador 
 * Arma
 * Ferramenta
 * Objeto Inusitado
-
-<br>
-
-[Voltar para o início](home.md)

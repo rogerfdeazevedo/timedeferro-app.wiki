@@ -1,5 +1,7 @@
 # Interface
 
+![fluxo-de-telas][fluxo-de-telas-url]
+
 <br>
 
 ## (1) Tela Inicial - Menu
@@ -100,12 +102,6 @@ Salvamos uma lista com as últimas dez (10) missões jogadas pelo jogador. Quand
 * Level
 
 <br>
-
-## Fluxo de Telas
-
-<br>
-
-![fluxo-de-telas][fluxo-de-telas-url]
 
 <!-- Markdown link & img dfn's -->
 

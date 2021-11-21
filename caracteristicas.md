@@ -76,6 +76,4 @@ Todos os personagens possuem essa característica, e começam o jogo com três p
 Todos os personagens possuem essa característica, da mesma forma que as Habilidades, serão iniciadas aleatoriamente quando o Jogador começar o jogo.
 Cálculo: Inteiro aleatório entre 1 e 10.
 
-<br>
 
-[Voltar para o início](home.md)

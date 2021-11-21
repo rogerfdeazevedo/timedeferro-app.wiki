@@ -231,10 +231,6 @@ As vezes participa de corridas de carros proibidas, e nas horas vagas é chamado
 | Habilidades         | Meu herói - Cientista político        |
 | Especial         | Eles querem nos matar         |
 
-<br>
-
-
-[Voltar para o início](home.md)
 
 <!-- Markdown link & img dfn's -->
 

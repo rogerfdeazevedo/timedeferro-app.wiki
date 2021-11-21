@@ -41,9 +41,3 @@ Toda missão começa com Rank mais baixo que é o F, e vai escalando para o C, B
 | Classificação B         | >= 250 pts e < 350 pts         |
 | Classificação C         | >= 150 pts e < 250 pts        |
 | Classificação F        | < 150 pts         |
-
-
-
-<br>
-
-[Voltar para o início](home.md)

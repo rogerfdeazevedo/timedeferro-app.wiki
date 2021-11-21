@@ -53,20 +53,6 @@ Os controles contam com ações touch nativas da plataforma.
 
 <br>
 
-# Sumário
-
-1. [Interface](interface.md)
-2. [Características dos Personagens](caracteristicas.md)
-3. [Sistema de Missão](sistema-de-missao.md)
-4. [Sistema de Estratégia](sistema-de-estrategia.md)
-5. [Sistema de Combate](sistema-de-combate.md)
-6. [Sistema de Rank](sistema-de-rank.md)
-7. [Personagens](personagens.md)
-
-
-
-
-
 <!-- Markdown link & img dfn's -->
 
 [paletacor1-url]: img/paleta-cor-1.png
