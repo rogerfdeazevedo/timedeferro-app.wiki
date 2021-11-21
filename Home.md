@@ -1,4 +1,4 @@
-# Game Desing Document - Time de Ferro
+# Game Design Document - Time de Ferro
 
  <br/>
 

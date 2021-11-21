@@ -1,5 +1,9 @@
 # Interface
 
+## Fluxo de Telas
+
+<br>
+
 ![fluxo-de-telas][fluxo-de-telas-url]
 
 <br>
@@ -17,7 +21,7 @@ Nessa tela temos uma arte com o logo do jogo e as opções:
 
 ## (2) Introdução com Professor Artigo
 
-O personagem Professor Artigo, faz uma breve explicação da história do jogo e sobre como jogar. Com a confirmação do jogador, o jogo inicia e vamos para a primeira missão. O Jogador tem a opção de pular para Descrição da Missão.
+O personagem Professor Artigo, faz uma breve explicação da história do jogo e sobre como jogar. Com a confirmação do jogador, o jogo inicia e vamos para a primeira missão. 
 
 <br>
 
@@ -34,13 +38,15 @@ Professor Artigo descreve o Cenário, o Problema e o Antagonista da fase.
 
 ## (4) Seleção de Herói
 
-Professor Artigo pede ajuda do jogador para escolher na lista, o herói com o melhor perfil para resolver a missão.
+Professor Artigo pede ajuda do jogador para escolher um herói da lista, com o melhor perfil para resolver a missão.
 
 <br>
 
 ## (5) Seleção de Estratégia 
 
-Professor Artigo pede ajuda novamente ao jogador para escolher uma Estratégia para auxiliar o Herói na missão. Essa estratégia pode ser uma:
+Professor Artigo pede ajuda novamente ao jogador para escolher a melhor Estratégia para auxiliar o Herói na missão. 
+
+Essa estratégia pode ser uma:
 
 * Arma
 * Ferramenta
@@ -50,7 +56,7 @@ Professor Artigo pede ajuda novamente ao jogador para escolher uma Estratégia p
 
 ## (6) Combate
 
-O resultado do combate define se o Jogador vence ou não, o Antagonista para poder resolver o problema da Missão. 
+O resultado do combate define se o Jogador vence o Antagonista, para poder resolver o problema da Missão. 
 
 <br>
 
@@ -58,36 +64,32 @@ O resultado do combate define se o Jogador vence ou não, o Antagonista para pod
 
 Caso o jogador tenha vencido a missão, apresentamos a tela de Sucesso, do contrário a tela de Game Over.
 
-<br>
-
-## (8) Sucesso
-
 Na tela de Sucesso apresentamos a imagem do Herói com um sistema de Rank alfabético e pontuação de Score.
 
 <br>
 
-## (9) Game Over
+## (8) Game Over
 
-Na tela uma imagem do vilão do jogo – **_Lirou Diou_** reclamando para o Jogador, de forma aleatória dizendo uma das frases:
+Na tela apresentamos a imagem do vilão do jogo – **_Lirou Diou_** reclamando para o Jogador, dizendo uma das frases abaixo. A cada Game Over , fazemos um sorteio para definir qual frase exibir.
 
 * *“Não tô te xingando o animal!”.
 * *“Tu vai tomar um tufo!”
 
 <br>
 
-## (10) Tela Final
+## (9) Tela Final
 
-Quando o jogador passar o último level, irá ver uma imagem dos heróis prendendo o vilão.
-
-<br>
-
-## (11) Créditos
-
-Informações do autor do jogo, dos colaboradores caso tenha e do professor e disciplina do curso.
+Quando o jogador passar o último Level, irá ver uma imagem dos heróis prendendo o vilão.
 
 <br>
 
-## (12) Histórico de Missões
+## (10) Créditos
+
+Informações do autor do jogo, de colaboradores (caso tenha), dos recursos utilizados, do professor e disciplina do curso.
+
+<br>
+
+## (11) Histórico de Missões
 
 Salvamos uma lista com as últimas dez (10) missões jogadas pelo jogador. Quando passar desse limite apagamos sempre a missão mais antiga (com o id menor), para salvar a mais recente. Uma descrição da missão com os dados:
 

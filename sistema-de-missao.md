@@ -1,5 +1,3 @@
-# Sistema de Missão
-
 <br>
 
 São sorteadas de forma aleatória as três variáveis que compõem a dificuldade do level.

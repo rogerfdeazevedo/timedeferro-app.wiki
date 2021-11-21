@@ -1,4 +1,7 @@
-# Sistema de Combate – Super Trunfo (inspirado)
+
+<br>
+
+> Sistema inspirado no CardGame Super Trunfo.
 
 <br>
 
