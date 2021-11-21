@@ -106,7 +106,3 @@ Salvamos uma lista com as últimas dez (10) missões jogadas pelo jogador. Quand
 <!-- Markdown link & img dfn's -->
 
 [fluxo-de-telas-url]: img/fluxo-de-telas.png
-
-<br>
-
-[Voltar para o início](home.md)
