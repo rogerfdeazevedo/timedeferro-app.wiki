@@ -1,6 +1,6 @@
-# Sistema de Rank Alfabético
-
 <br>
+
+**Sistema de Rank Alfabético**
 
 Toda missão começa com Rank mais baixo que é o F, e vai escalando para o C, B, A e o máximo S de acordo com as escolhas do jogador e sucesso no combate.
 
