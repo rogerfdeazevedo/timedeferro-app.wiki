@@ -35,7 +35,7 @@ Nessa tela temos uma arte com o logo do jogo e as opções:
 
 <br>
 
-<!--[tela-01][tela-01-url]-->
+![tela-01][tela-01-url]
 
 <br>
 
