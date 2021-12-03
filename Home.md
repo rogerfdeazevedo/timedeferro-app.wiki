@@ -1,7 +1,3 @@
-# Game Design Document - Time de Ferro
-
- <br/>
-
 ## Identidade do jogo
 
 

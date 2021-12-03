@@ -3,9 +3,13 @@
 ## Mentor dos Heróis
 <br>
 
-**Professor Artigo**
+### 01 - Professor Artigo
 
-<!-- ![personagem1][personagem-1-url]  -->
+<br>
+
+![personagem1][personagem-01-url]
+
+<br>
 
 É um renomado “mestre-prático-teórico”, embasado na “literatura sagrada” da ciência e tecnologia. Ele é o mentor de um grupo de jovens heróis em treinamento, conhecidos como **_Time de Ferro_**.
 
@@ -19,9 +23,13 @@ Ele precisa escolher com cuidado, quais heróis são mais adequados para resolve
 
 <br>
 
-**Motoqueiro Metal**
+### 02 - Motoqueiro Metal
 
-<!--![personagem2][personagem-02-url]-->
+<br>
+
+![personagem2][personagem-02-url]
+
+<br>
 
 Negociou sua alma com os antigos espíritos do metal, em troca de poderes. Pârpou precisa viver como um pagodeiro, exceto quando invoca seus poderes e se transforma em um vigilante mascarado.
 
@@ -37,9 +45,13 @@ Negociou sua alma com os antigos espíritos do metal, em troca de poderes. Pârp
 
 <br>
 
-**Homem-Jaguatirica**
+### 03 - Homem-Jaguatirica
 
-<!--![personagem3][personagem-03-url]-->
+<br>
+
+![personagem3][personagem-03-url]
+
+<br>
 
 Crítico de restaurante “amador-profissional” no seu tempo livre, sempre à procura de novos pratos e novos sabores típicos. Gosta muito do Macarrão com almôndegas e Pizza Portuguesa. 
 
@@ -55,9 +67,13 @@ Crítico de restaurante “amador-profissional” no seu tempo livre, sempre à 
 
 <br>
 
-**Mister Bolerinho**
+### 04 - Mister Bolerinho
 
-<!--![personagem4][personagem-04-url]-->
+<br>
+
+![personagem4][personagem-04-url]
+
+<br>
 
 Administra a Casa de Banhos Holandês Voador e também é conhecido como vigilante mascarado aposentado, mas está de volta à ativa.
 
@@ -73,9 +89,13 @@ Administra a Casa de Banhos Holandês Voador e também é conhecido como vigilan
 
 <br>
 
-**Escoteiro Mustache**
+### 05 - Escoteiro Mustache
 
-<!--![personagem5][personagem-05-url]-->
+<br>
+
+![personagem5][personagem-05-url]
+
+<br>
 
 Mestre dos disfarces, voz de veludo, as vezes oculto na multidão. Um vigilante solitário, mas que também luta contra o crime.
 
@@ -91,9 +111,13 @@ Mestre dos disfarces, voz de veludo, as vezes oculto na multidão. Um vigilante 
 
 <br>
 
-**DJ Golfinho**
+### 06 - DJ Golfinho
 
-<!--![personagem6][personagem-06-url]-->
+<br>
+
+![personagem][personagem-06-url]
+
+<br>
 
 As vezes participa de corridas de carros proibidas, e nas horas vagas é chamado em festas para “discotecar” (ele só aperta o play, mas tudo bem).
 
@@ -115,9 +139,13 @@ As vezes participa de corridas de carros proibidas, e nas horas vagas é chamado
 
 <br>
 
-**Carlão, agiota que não mata**
+### 07 - Carlão, agiota que não mata
 
-<!--![personagem7][personagem-07-url]-->
+<br>
+
+![personagem7][personagem-07-url]
+
+<br>
 
 
 | Característica        | .        |
@@ -128,11 +156,13 @@ As vezes participa de corridas de carros proibidas, e nas horas vagas é chamado
 
 <br>
 
-**Luma Madeira, mulher com voz de homem**
+### 08 - Luma Madeira, mulher com voz de homem
 
 <br>
 
-<!--![personagem8][personagem-08-url]-->
+![personagem8][personagem-08-url]
+
+<br>
 
 
 | Característica        | .        |
@@ -143,12 +173,13 @@ As vezes participa de corridas de carros proibidas, e nas horas vagas é chamado
 
 <br>
 
-**Toninho, bêbado tarado**
+### 09 - Toninho, bêbado tarado
 
 <br>
 
-<!--![personagem9][personagem-09-url]-->
+![personagem9][personagem-09-url]
 
+<br>
 
 | Característica        | .        |
 | ------------- |:-------------:|
@@ -158,12 +189,13 @@ As vezes participa de corridas de carros proibidas, e nas horas vagas é chamado
 
 <br>
 
-**Pingu Lin, cozinheiro asiático**
+### 10 - Pingu Lin, cozinheiro asiático
 
 <br>
 
-<!--![personagem10][personagem-10-url]-->
+![personagem10][personagem-10-url]
 
+<br>
 
 | Característica        | .        |
 | ------------- |:-------------:|
@@ -173,12 +205,13 @@ As vezes participa de corridas de carros proibidas, e nas horas vagas é chamado
 
 <br>
 
-**Juninho, fanático político de apartamento**
+### 11 - Juninho, fanático político de apartamento
 
 <br>
 
-<!--![personagem11][personagem-12-url]-->
+![personagem11][personagem-11-url]
 
+<br>
 
 | Característica        | .        |
 | ------------- |:-------------:|
@@ -192,9 +225,13 @@ As vezes participa de corridas de carros proibidas, e nas horas vagas é chamado
 
 <br>
 
-**Lirou Diou, Pintier Raivoso**
+### 12 - Lirou Diou, Pintier Raivoso
 
-<!--![personagem13][personagem-13-url]-->
+<br>
+
+![personagem12][personagem-12-url]
+
+<br>
 
 O novo chefão do crime do **_“Bairro Proibido”_**, durante algum tempo foi um simples e bom funcionário. Mas, sofria de uma rara condição que o deixava agitado quando era contrariado.
 
@@ -206,16 +243,15 @@ Após grandes eventos em **_“Saranda City”_**, ele aproveitou o vácuo de po
 
 <!-- Markdown link & img dfn's -->
 
-[personagem-1-url]: img/personagem-1.png
-[personagem-2-url]: img/personagem-2.png
-[personagem-3-url]: img/personagem-3.png
-[personagem-4-url]: img/personagem-4.png
-[personagem-5-url]: img/personagem-5.png
-[personagem-6-url]: img/personagem-6.png
-[personagem-7-url]: img/personagem-7.png
-[personagem-8-url]: img/personagem-8.png
-[personagem-9-url]: img/personagem-9.png
+[personagem-01-url]: img/personagem-01.png
+[personagem-02-url]: img/personagem-02.png
+[personagem-03-url]: img/personagem-03.png
+[personagem-04-url]: img/personagem-04.png
+[personagem-05-url]: img/personagem-05.png
+[personagem-06-url]: img/personagem-06.png
+[personagem-07-url]: img/personagem-07.png
+[personagem-08-url]: img/personagem-08.png
+[personagem-09-url]: img/personagem-09.png
 [personagem-10-url]: img/personagem-10.png
 [personagem-11-url]: img/personagem-11.png
 [personagem-12-url]: img/personagem-12.png
-[personagem-13-url]: img/personagem-13.png
