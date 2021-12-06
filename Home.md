@@ -30,15 +30,6 @@ O jogador assume o papel do personagem principal, que é um mentor de heróis. P
   
 <br>
 
-## Arte
-Será um jogo 2D inspirado em pixel art.
-
-**Paleta de cores**
-
-![paletacor1][paletacor1-url]
-
-![paletacor2][paletacor2-url]
-
 **Música/Trilha Sonora**
 
 Talvez o jogo possua duas trilhas.
@@ -51,5 +42,3 @@ Os controles contam com ações touch nativas da plataforma.
 
 <!-- Markdown link & img dfn's -->
 
-[paletacor1-url]: img/paleta-cor-1.png
-[paletacor2-url]: img/paleta-cor-2.png

@@ -63,7 +63,7 @@ Observe bem os detalhes nas missões, e as caracterícias dos heróis. E escolha
 
 <br>
 
-<!--[tela-02][tela-02-url]-->
+![tela-02][tela-02-url]
 
 <br>
 
