@@ -288,8 +288,9 @@ Salvamos uma lista com as últimas duas (2) aventuras jogadas pelo jogador. Cada
 
 Quando passar desse limite apagamos sempre a missão mais antiga (com o id menor), para salvar a mais recente. Uma descrição da missão com os dados:
 
-* Id
 * Id da Aventura
+* Data da Aventura
+* Id da Missão
 * Data da Missão
 * Cenário
 * Problema
