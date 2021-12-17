@@ -1,4 +1,3 @@
-<br>
 
 ## Mentor dos Heróis
 <br>
@@ -156,7 +155,7 @@ As vezes participa de corridas de carros proibidas, e nas horas vagas é chamado
 
 <br>
 
-### 08 - Luma Madeira, mulher com voz de homem
+### 08 - Tasha Padonna, Fumante compulsiva
 
 <br>
 

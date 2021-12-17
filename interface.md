@@ -7,8 +7,8 @@
 Nessa tela temos uma arte com o logo do jogo e as opções: 
 
 * Novo Jogo
-* Continuar
-* Histórico 
+* [CANCELADO] Continuar
+* [CANCELADO] Histórico 
 * Créditos 
 * Sair
 
@@ -91,7 +91,7 @@ Cinco (5) pontos de local espalhados pelo mapa, indicam os Levels que serão as 
 
 <br>
 
-<!--[tela-03][tela-03-url]-->
+![tela-03][tela-03-url]
 
 <br>
 
@@ -139,7 +139,7 @@ O Jogador precisa fazer uma escolha, nessa tela vamos ter:
 
 ---
 
-## Tela#06 - Arsenal (Seleção de Estratégia) 
+## [CANCELADO] Tela#06 - Arsenal (Seleção de Estratégia) 
 
 O Jogador precisa escolher a melhor Estratégia para auxiliar o Herói na missão, nessa tela vamos ter:
 
@@ -247,7 +247,7 @@ Na tela apresentamos a imagem do vilão do jogo – **_Lirou Diou_** reclamando 
 
 ---
 
-## Tela#11 - Cidade Segura ou não ... (Tela Final)
+## [CANCELADO] Tela#11 - Cidade Segura ou não ... (Tela Final)
 
 Quando o jogador passar o último Level, irá ver uma imagem dos heróis prendendo o vilão.
 
@@ -263,7 +263,7 @@ Quando o jogador passar o último Level, irá ver uma imagem dos heróis prenden
 
 ---
 
-## Tela#12 - Créditos
+## [CANCELADO] Tela#12 - Créditos
 
 Informações de:
 
@@ -282,7 +282,7 @@ Informações de:
 
 ---
 
-## Tela#13 - Histórico
+## [CANCELADO]Tela#13 - Histórico
 
 Salvamos uma lista com as últimas duas (2) aventuras jogadas pelo jogador. Cada aventura tem no máximo cinco (5) Leveis, totalizando dez (10) registros no banco de dados.
 
