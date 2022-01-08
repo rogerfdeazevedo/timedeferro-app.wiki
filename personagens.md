@@ -6,7 +6,7 @@
 
 <br>
 
-![personagem1][personagem-01-url]
+| ![personagem1][personagem-01-url] | ![personagem1-gif][personagem-01-gif-url] |
 
 <br>
 
@@ -243,6 +243,7 @@ Após grandes eventos em **_“Saranda City”_**, ele aproveitou o vácuo de po
 <!-- Markdown link & img dfn's -->
 
 [personagem-01-url]: img/personagem-01.png
+[personagem-01-gif-url]: img/personagem-01_gif.gif
 [personagem-02-url]: img/personagem-02.png
 [personagem-03-url]: img/personagem-03.png
 [personagem-04-url]: img/personagem-04.png
